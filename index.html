@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PriCine — Seu cinema completo</title>
+  <style>
+    :root {
+      --bg:#0b0b0f; --card:#14141c; --primary:#e50914; --text:#f5f5f7; --muted:#b3b3b3;
+      --kid:#7c7cff; --adult:#ff5c93;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text)}
+    header{min-height:90vh;display:grid;place-items:center;text-align:center;
+      background:radial-gradient(1200px 500px at 50% -20%,rgba(229,9,20,.35),transparent),
+      linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.9)),
+      url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;background-position:center}
+    header h1{font-size:3.2rem;margin-bottom:.4rem}
+    header p{max-width:720px;margin:0 auto 1.2rem;color:var(--muted)}
+    .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .btn{padding:14px 24px;border-radius:999px;border:none;font-weight:700;text-decoration:none;cursor:pointer}
+    .btn.primary{background:var(--primary);color:#fff}
+    .btn.secondary{background:#222;color:#fff}
+    section{padding:56px 18px}
+    .container{max-width:1100px;margin:0 auto}
+    h2{margin-bottom:18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:var(--card);border-radius:18px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .tag{display:inline-block;padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:700;margin-bottom:10px}
+    .kid{background:rgba(124,124,255,.2);color:var(--kid)}
+    .adult{background:rgba(255,92,147,.2);color:var(--adult)}
+    .price{font-size:2.6rem;font-weight:800;color:var(--primary)}
+    footer{text-align:center;padding:30px;color:var(--muted)}
+  </style>
+</head>
+<body><header>
+  <div>
+    <h1>PriCine</h1>
+    <p>Seu cinema completo em casa. Filmes, séries, canais e muito mais, para toda a família.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://wa.me/5534996920663" target="_blank">Teste grátis no WhatsApp</a>
+      <a class="btn secondary" href="#planos">Ver detalhes</a>
+    </div>
+  </div>
+</header><section id="conteudo">
+  <div class="container">
+    <h2>O que você encontra no PriCine</h2>
+    <div class="grid">
+      <div class="card">📺 Canais abertos e fechados</div>
+      <div class="card">🎬 Filmes, séries e novelas</div>
+      <div class="card">📚 Documentários</div>
+      <div class="card">⚽ Jogos, lutas e esportes</div>
+      <div class="card">🎤 Reality shows</div>
+      <div class="card">🎨 Desenhos e canais infantis</div>
+    </div>
+  </div>
+</section><section>
+  <div class="container">
+    <h2>Conteúdos separados para cada público</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag kid">INFANTIL</span>
+        <p>Área dedicada para crianças, com canais infantis, desenhos e conteúdos seguros para toda a família.</p>
+      </div>
+      <div class="card">
+        <span class="tag adult">ADULTO</span>
+        <p>Conteúdo adulto totalmente opcional, separado e com aviso. Nada misturado com conteúdo infantil.</p>
+      </div>
+    </div>
+  </div>
+</section><section id="planos">
+  <div class="container">
+    <h2>Plano PriCine</h2>
+    <div class="card" style="text-align:center">
+      <p class="price">R$ 35,00 / mês</p>
+      <p>Sem fidelidade • Sem contrato • Sem compromisso</p>
+      <p>✔ Sem antena<br>✔ Sem fios<br>✔ Sem consulta SPC / Serasa</p>
+      <a class="btn primary" href="https://wa.me/5534996920663" target="_blank">Quero testar agora</a>
+    </div>
+  </div>
+</section><footer>
+  <p>PriCine © Todos os direitos reservados</p>
+</footer></body>
+</html>
